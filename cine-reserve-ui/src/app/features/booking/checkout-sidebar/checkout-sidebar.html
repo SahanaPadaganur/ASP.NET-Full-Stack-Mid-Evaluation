@@ -1,0 +1,26 @@
+<div class="sidebar-container" *ngIf="selectedSeats$ | async as seats">
+  <h2>Booking Summary</h2>
+  
+  <div class="cart-items" *ngIf="seats.length > 0; else emptyCart">
+    <div class="ticket-row" *ngFor="let seat of seats">
+      <span>Seat {{ seat.rowNumber }}{{ seat.seatNumber }} <span *ngIf="seat.isVip" class="vip-badge">VIP</span></span>
+      <span>${{ seat.basePrice | number:'1.2-2' }}</span>
+    </div>
+  </div>
+
+  <ng-template #emptyCart>
+    <p class="empty-text">No seats selected yet. Click the grid to choose your seats!</p>
+  </ng-template>
+
+  <div class="total-section">
+    <span>Total:</span>
+    <span class="total-price">${{ calculateTotal(seats) | number:'1.2-2' }}</span>
+  </div>
+
+  <button 
+    class="checkout-btn" 
+    [disabled]="seats.length === 0"
+    (click)="onCheckout(seats)">
+    Confirm & Pay
+  </button>
+</div>

@@ -1,0 +1,20 @@
+## User-specific files
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Release]/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+## Node / Angular files
+node_modules/
+/dist/
+/.angular/

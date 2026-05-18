@@ -1,0 +1,82 @@
+.cinema-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  padding: 2rem;
+  background-color: #121212; /* Dark mode background */
+  border-radius: 12px;
+  color: white;
+}
+
+/* Create a curved cinema screen effect */
+.screen-curve {
+  width: 80%;
+  height: 60px;
+  background: linear-gradient(to bottom, #555, #222);
+  border-top-left-radius: 50% 100%;
+  border-top-right-radius: 50% 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 -15px 30px rgba(255, 255, 255, 0.1);
+}
+
+.screen-text {
+  letter-spacing: 8px;
+  font-weight: bold;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* The actual 10-column grid */
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 12px;
+}
+
+/* Base seat design */
+.seat {
+  width: 45px;
+  height: 45px;
+  border-radius: 8px 8px 4px 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.4);
+  user-select: none;
+}
+
+/* Animations for clicking */
+.seat:hover:not(.sold) {
+  transform: scale(1.1) translateY(-4px);
+}
+
+/* The 3 conditional states */
+.available {
+  background-color: #2e7d32; /* Green */
+  color: white;
+}
+
+.selected {
+  background-color: #1976d2; /* Blue */
+  color: white;
+  box-shadow: 0 0 15px #1976d2;
+  transform: scale(1.1);
+}
+
+.sold {
+  background-color: #333333; /* Dark Grey */
+  color: #666666;
+  cursor: not-allowed;
+}
+
+/* Gold border for back rows */
+.vip {
+  border: 2px solid #ffd700; 
+}

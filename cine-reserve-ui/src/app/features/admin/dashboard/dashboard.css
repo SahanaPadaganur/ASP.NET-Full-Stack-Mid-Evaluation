@@ -1,0 +1,46 @@
+.admin-container {
+  padding: 3rem;
+  background-color: #0a0a0a;
+  min-height: 100vh;
+  color: white;
+}
+
+h1 { color: #ff9800; margin-bottom: 0.5rem; }
+.warning-text { color: #888; font-family: monospace; border-bottom: 1px solid #333; padding-bottom: 2rem; }
+
+.admin-panels {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.panel {
+  background-color: #1e1e1e;
+  padding: 2rem;
+  border-radius: 12px;
+  flex: 1;
+  border-top: 4px solid #ff9800;
+}
+
+.form-group { margin-bottom: 1.5rem; }
+label { display: block; margin-bottom: 0.5rem; color: #bbb; }
+input {
+  width: 100%;
+  padding: 10px;
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  color: white;
+  border-radius: 4px;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff9800;
+  color: #000;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.btn-submit:hover { background-color: #e68a00; }

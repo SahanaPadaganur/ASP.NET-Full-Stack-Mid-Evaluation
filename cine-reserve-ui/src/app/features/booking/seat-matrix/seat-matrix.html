@@ -1,0 +1,20 @@
+<div class="cinema-container">
+  <div class="screen-curve">
+    <div class="screen-text">CINEMA SCREEN</div>
+  </div>
+
+  <div class="seat-grid">
+    <div 
+      *ngFor="let seat of seats$ | async" 
+      class="seat"
+      [ngClass]="{
+        'available': seat.status === 'available',
+        'selected': seat.status === 'selected',
+        'sold': seat.status === 'sold',
+        'vip': seat.isVip
+      }"
+      (click)="onSeatClick(seat)">
+      {{ seat.rowNumber }}{{ seat.seatNumber }}
+    </div>
+  </div>
+</div>

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CineReserve.Core/CineReserve.Core.csproj" />
+  <Project Path="CineReserve.Infrastructure/CineReserve.Infrastructure.csproj" />
+  <Project Path="CineReserveWebAPI/CineReserveWebAPI.csproj" />
+</Solution>

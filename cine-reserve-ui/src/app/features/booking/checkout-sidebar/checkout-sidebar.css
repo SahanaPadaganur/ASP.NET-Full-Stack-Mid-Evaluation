@@ -1,0 +1,90 @@
+.sidebar-container {
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  padding: 2rem;
+  color: white;
+  width: 300px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+h2 {
+  margin-top: 0;
+  border-bottom: 1px solid #333;
+  padding-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.cart-items {
+  flex-grow: 1;
+  overflow-y: auto;
+  margin: 1.5rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ticket-row {
+  display: flex;
+  justify-content: space-between;
+  background-color: #2a2a2a;
+  padding: 10px 15px;
+  border-radius: 6px;
+  border-left: 4px solid #1976d2;
+}
+
+.vip-badge {
+  background-color: gold;
+  color: black;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 8px;
+  font-weight: bold;
+}
+
+.empty-text {
+  color: #888;
+  font-style: italic;
+  flex-grow: 1;
+  margin: 1.5rem 0;
+}
+
+.total-section {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.25rem;
+  font-weight: bold;
+  border-top: 2px solid #333;
+  padding-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.total-price {
+  color: #4CAF50;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.checkout-btn:hover:not(:disabled) {
+  background-color: #1565c0;
+}
+
+.checkout-btn:disabled {
+  background-color: #444;
+  color: #888;
+  cursor: not-allowed;
+}

@@ -1,0 +1,21 @@
+<div class="filter-container">
+  <h3>Select Showtime</h3>
+  
+  <div class="tabs-wrapper" *ngIf="showtimes.length > 0; else noShows">
+    <button 
+      *ngFor="let show of showtimes" 
+      class="tab-btn" 
+      [class.active]="show.id === selectedShowtimeId"
+      (click)="onSelect(show.id)">
+      <span class="movie-title">{{ show.title }}</span>
+      <span class="movie-time">{{ show.startTime | date:'shortTime' }}</span>
+      <span class="movie-date">{{ show.startTime | date:'MMM d' }}</span>
+    </button>
+  </div>
+
+  <ng-template #noShows>
+    <div class="no-shows-alert">
+      No showtimes available. Please log in as Admin to schedule movies.
+    </div>
+  </ng-template>
+</div>

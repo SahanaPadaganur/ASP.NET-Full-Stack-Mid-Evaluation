@@ -1,0 +1,36 @@
+<div class="admin-container">
+  <h1>Staff Dashboard</h1>
+  <p class="warning-text">Access Restricted: Authorized Personnel Only</p>
+
+  <div class="admin-panels">
+    <div class="panel">
+      <h2>1. Add New Movie</h2>
+      <form (ngSubmit)="onAddMovie()">
+        <div class="form-group">
+          <label>Movie Title</label>
+          <input type="text" [(ngModel)]="newMovie.title" name="title" required placeholder="e.g. Inception">
+        </div>
+        <div class="form-group">
+          <label>Duration (Minutes)</label>
+          <input type="number" [(ngModel)]="newMovie.durationMins" name="duration" required>
+        </div>
+        <button type="submit" class="btn-submit">Save Movie</button>
+      </form>
+    </div>
+
+    <div class="panel">
+      <h2>2. Schedule Showtime</h2>
+      <form (ngSubmit)="onAddShowtime()">
+        <div class="form-group">
+          <label>Target Movie ID</label>
+          <input type="number" [(ngModel)]="newShowtime.movieId" name="movieId" required>
+        </div>
+        <div class="form-group">
+          <label>Start Time</label>
+          <input type="datetime-local" [(ngModel)]="newShowtime.startTime" name="startTime" required>
+        </div>
+        <button type="submit" class="btn-submit">Schedule Show</button>
+      </form>
+    </div>
+  </div>
+</div>
